@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Informatika | Fathurrahman</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm transition-nav"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home"
+          >PORTO<span class="text-primary">FOLIO</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          title="Toggle navigation menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#saran">Saran</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kontak">Kontak</a>
+            </li>
+            <li class="nav-item ms-lg-3 d-flex align-items-center">
+              <button
+                id="dark-mode-toggle"
+                class="btn btn-link nav-link text-white shadow-none"
+                title="Toggle dark mode"
+                aria-label="Toggle dark mode"
+              >
+                <i class="fas fa-moon" id="theme-icon"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Se-->
+    <header class="hero-section" id="home">
+      <div
+        class="container text-center"
+        data-aos="zoom-in"
+        data-aos-duration="1000"
+      >
+        <h1 class="display-2 fw-bold mb-3">Welcome!</h1>
+        <p class="lead mb-4 fs-3">
+          Future <span class="text-info fw-bold" id="typing-effect"></span>
+        </p>
+        <a
+          href="#about"
+          class="btn btn-primary btn-lg px-4 py-2 shadow-lg rounded-pill"
+          >Explore Me</a
+        >
+      </div>
+    </header>
+
+    <!-- About Me / Tentang Saya -->
+    <section class="container section-padding" id="about">
+      <div class="row align-items-center">
+        <div class="col-md-5 text-center" data-aos="fade-right">
+          <img
+            src="aset/WhatsApp Image 2026-04-07 at 10.47.44 AM.jpeg"
+            alt="Foto Profil"
+            class="profile-img shadow-lg"
+          />
+        </div>
+        <div class="col-md-7" data-aos="fade-left">
+          <h2 class="fw-bold">About <span class="text-primary">Me</span></h2>
+          <p class="fs-5 text-muted mt-3">
+            Saya adalah mahasiswa Teknik Informatika yang berfokus pada inovasi
+            teknologi digital. Berdomisili di
+            <span class="highlight">Yogyakarta</span>, saya terus mengeksplorasi
+            berbagai bidang di dunia IT, termasuk fintech, cybersecurity, AI,
+            web development, dan data analysis. Dengan semangat untuk terus
+            belajar dan berkembang, saya berkomitmen untuk memberikan kontribusi
+            positif dalam setiap proyek yang saya kerjakan. Saya percaya bahwa
+            teknologi dapat menjadi alat yang kuat untuk menciptakan solusi
+            inovatif dan meningkatkan kualitas hidup. Mari kita jelajahi dunia
+            teknologi bersama!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section-padding section-alt" id="skills">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5" data-aos="fade-up">
+          My Specialized <span class="text-primary">Skills</span>
+        </h2>
+        <div class="row g-4 text-center">
+          <div
+            class="col-md-4 col-lg-2 offset-lg-1"
+            data-aos="flip-up"
+            data-aos-delay="100"
+          >
+            <div class="skill-card shadow-sm p-4">
+              <i class="fas fa-wallet fa-3x text-success mb-3"></i>
+              <h6>Fintech</h6>
+            </div>
+          </div>
+          <div
+            class="col-md-4 col-lg-2"
+            data-aos="flip-up"
+            data-aos-delay="200"
+          >
+            <div class="skill-card shadow-sm p-4">
+              <i class="fas fa-user-shield fa-3x text-danger mb-3"></i>
+              <h6>Cybersecurity</h6>
+            </div>
+          </div>
+          <div
+            class="col-md-4 col-lg-2"
+            data-aos="flip-up"
+            data-aos-delay="300"
+          >
+            <div class="skill-card shadow-sm p-4">
+              <i class="fas fa-brain fa-3x text-warning mb-3"></i>
+              <h6>AI</h6>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-2"
+            data-aos="flip-up"
+            data-aos-delay="400"
+          >
+            <div class="skill-card shadow-sm p-4">
+              <i class="fas fa-code fa-3x text-primary mb-3"></i>
+              <h6>Web Dev</h6>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-2"
+            data-aos="flip-up"
+            data-aos-delay="500"
+          >
+            <div class="skill-card shadow-sm p-4">
+              <i class="fas fa-chart-line fa-3x text-info mb-3"></i>
+              <h6>Data Analyst</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="container section-padding" id="projects">
+      <h2 class="text-center fw-bold mb-5" data-aos="fade-up">
+        Featured <span class="text-primary">Projects</span>
+      </h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card border-0 shadow project-card">
+            <img
+              src="aset/project1.jpg"
+              class="card-img-top"
+              alt="Fintech App"
+            />
+            <div class="card-body">
+              <h5 class="fw-bold">Web nonton</h5>
+              <p class="text-muted small">website untuk menonton</p>
+              <div class="d-flex gap-2">
+                <span class="badge bg-primary">JavaScript</span>
+                <span class="badge bg-info">React</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- saran-->
+    <section class="container section-padding" id="saran">
+      <div class="row justify-content-center">
+        <div class="col-md-8" data-aos="fade-up">
+          <div class="card p-4 shadow-sm border-0 saran-card">
+            <h2 class="fw-bold mb-3 text-center">
+              Berikan <span class="text-primary">Saran</span>
+            </h2>
+            <p class="text-center text-muted mb-4">
+              Punya ide atau masukan? Silakan tulis di bawah!
+            </p>
+
+            <form
+              action="https://formspree.io/f/aaufar22r@gmail.com"
+              method="POST"
+              id="saran-form"
+            >
+              <div class="mb-3">
+                <label for="emailDest" class="form-label fw-bold small"
+                  >Kirim ke:</label
+                >
+                <div class="position-relative">
+                  <i
+                    class="fas fa-envelope position-absolute top-50 start-0 translate-middle-y ms-3 text-primary opacity-50"
+                  ></i>
+                  <input
+                    id="emailDest"
+                    type="text"
+                    class="form-control email-dest-input ps-5"
+                    value="aaufar22r@gmail.com"
+                    placeholder="Email tujuan"
+                    readonly
+                  />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="namaSaran" class="form-label fw-bold small"
+                  >Nama Anda</label
+                >
+                <input
+                  type="text"
+                  name="name"
+                  class="form-control bg-light-input"
+                  id="namaSaran"
+                  placeholder="Masukkan nama..."
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="pesanSaran" class="form-label fw-bold small"
+                  >Saran / Pesan</label
+                >
+                <textarea
+                  name="message"
+                  class="form-control bg-light-input"
+                  id="pesanSaran"
+                  rows="4"
+                  placeholder="Tuliskan saran Anda di sini..."
+                  required
+                ></textarea>
+              </div>
+
+              <input
+                type="hidden"
+                name="_subject"
+                value="Saran Baru dari Portofolio!"
+              />
+
+              <div class="text-end">
+                <button
+                  type="submit"
+                  class="btn btn-primary px-5 rounded-pill shadow-lg"
+                >
+                  Kirim Pesan <i class="fas fa-paper-plane ms-2"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Kontak -->
+    <section class="section-padding section-alt" id="kontak">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5" data-aos="fade-up">
+          Kontak <span class="text-primary">Saya</span>
+        </h2>
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-right">
+            <div
+              class="card h-100 p-4 border-0 shadow-sm text-center card-hover"
+            >
+              <h5 class="fw-bold mb-4">Kontak Person</h5>
+              <a
+                href="https://wa.me/6283141460321"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon wa mx-auto mb-3 text-decoration-none"
+                title="Hubungi via WhatsApp"
+                aria-label="Hubungi via WhatsApp"
+              >
+                <i class="fab fa-whatsapp"></i>
+              </a>
+              <p class="fw-bold fs-5">+6283141460321</p>
+              <div class="d-flex justify-content-center gap-3 mt-4">
+                <a
+                  href="https://www.instagram.com/fathurahmanzz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-icon inst"
+                  title="Instagram"
+                  aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-icon fb"
+                  title="Facebook"
+                  aria-label="Facebook"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-8" data-aos="fade-left">
+            <div
+              class="ratio ratio-16x9 shadow-sm rounded border overflow-hidden"
+              data-aos="zoom-in"
+            >
+              <iframe
+                title="Peta lokasi Kalasan, Yogyakarta"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31624.72491228222!2d110.4503648!3d-7.7681664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5989188d57b7%3A0x8bb09442db534e86!2sKalasan%2C%20Sleman%20Regency%2C%20Special%20Region%20of%20Yogyakarta!5e0!3m2!1sen!2sid!4v1712650000000!5m2!1sen!2sid"
+                width="100%"
+                height="100%"
+                allowfullscreen=""
+                loading="lazy"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 bg-dark text-white-50">
+      <p class="mb-0">© 2026 Fathurrahman | Informatics Student</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

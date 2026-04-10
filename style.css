@@ -1,0 +1,321 @@
+/* --- 1. SETTING DASAR & VARIABEL --- */
+:root {
+  --primary-blue: #0d6efd;
+  --secondary-info: #0dcaf0;
+  --bg-light: #ffffff;
+  --bg-alt-light: #f4f7fa;
+  --text-light: #212529;
+  --card-light: #ffffff;
+
+  --bg-dark: #0f172a;
+  --bg-dark-alt: #0b1120;
+  --text-dark: #f1f5f9;
+  --card-dark: #1e293b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+/* --- 2. FITUR DARK MODE --- */
+body.dark-mode {
+  background-color: var(--bg-dark) !important;
+  color: var(--text-dark);
+}
+
+body.dark-mode section {
+  background-color: var(--bg-dark);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+body.dark-mode .section-alt {
+  background-color: var(--bg-dark-alt) !important;
+}
+
+/* Teks Putih di Dark Mode */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #ffffff !important;
+}
+
+/* --- fix teks darj mode --- */
+
+body.dark-mode p,
+body.dark-mode .text-muted,
+body.dark-mode span:not(.text-primary):not(.text-info) {
+  color: #cbd5e1 !important;
+}
+
+/* memperjelas teks di kartu */
+body.dark-mode .card-body p,
+body.dark-mode .fs-5 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode h2 {
+  color: #ffffff !important;
+}
+
+/* --- FIX FORM SARAN DI DARK MODE --- */
+
+body.dark-mode label.form-label {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .saran-card p.text-muted {
+  color: #cbd5e1 !important;
+}
+
+/* M placeholder di dalam input */
+body.dark-mode .form-control::placeholder {
+  color: #94a3b8 !important;
+  opacity: 0.8;
+}
+
+/* Memperjelas border input */
+body.dark-mode .bg-light-input:focus {
+  background-color: #1e293b !important;
+  border-color: var(--secondary-info);
+  box-shadow: 0 0 0 0.25rem rgba(13, 202, 240, 0.2);
+}
+
+/* --- FIX TULISAN SAAT NGETIK DI DARK MODE --- */
+
+body.dark-mode .form-control {
+  color: #ffffff !important;
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+/* Biar saat diklik warnanya tetap konsisten */
+body.dark-mode .form-control:focus {
+  background-color: #1e293b !important;
+  color: #ffffff !important;
+  border-color: var(--secondary-info) !important;
+  box-shadow: 0 0 0 0.25rem rgba(13, 202, 240, 0.25);
+}
+
+/* Memperjelas warna placeholder */
+body.dark-mode .form-control::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* --- 3. NAVBAR --- */
+.navbar {
+  transition: all 0.4s ease-in-out;
+  padding: 15px 0;
+}
+
+.navbar.scrolled {
+  background-color: rgba(10, 25, 47, 0.95) !important;
+  padding: 10px 0;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* --- ANIMASI NAVBAR & LINK --- */
+
+/* Gaya Link Menu */
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  margin: 0 5px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* (Hover Effect) */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 5px;
+  left: 50%;
+  background-color: var(--secondary-info);
+  transition: all 0.3s ease-in-out;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+  width: 80%;
+}
+
+.nav-link:hover {
+  color: var(--secondary-info) !important;
+}
+
+/* Efek saat Navbar di-scroll */
+.navbar.scrolled {
+  background-color: rgba(15, 23, 42, 0.9) !important;
+  padding: 8px 0 !important;
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px); /* Efek kaca buram */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Animasi Logo Navbar */
+.navbar-brand {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+/* Tombol Dark Mode Hover */
+#dark-mode-toggle {
+  transition: all 0.3s ease;
+}
+
+#dark-mode-toggle:hover {
+  color: var(--secondary-info) !important;
+}
+
+/* Warna link saat Dark Mode */
+body.dark-mode .nav-link:hover {
+  color: var(--secondary-info) !important;
+}
+
+/* --- 4. HERO SECTION --- */
+.hero-section {
+  background:
+    linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)),
+    url("https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1920");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* --- 5. ANIMASI HOVER KARTU --- */
+/* Gabungan selector spy konsisten */
+.skill-card,
+.project-card,
+.card-hover {
+  border-radius: 15px;
+  background: var(--card-light);
+  border: 2px solid #e2e8f0;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important; /* Animasi membal */
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+/* Efek Hover Naik Ke Atas */
+.skill-card:hover,
+.project-card:hover,
+.card-hover:hover {
+  transform: translateY(-15px) scale(1.02) !important;
+  border-color: var(--primary-blue) !important;
+  box-shadow: 0 20px 30px rgba(13, 110, 253, 0.15) !important;
+}
+
+/* Style Kartu di Dark Mode */
+body.dark-mode .skill-card,
+body.dark-mode .project-card,
+body.dark-mode .card-hover {
+  background-color: var(--card-dark) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+body.dark-mode .skill-card:hover,
+body.dark-mode .project-card:hover {
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.5) !important;
+  border-color: var(--secondary-info) !important;
+}
+
+/* --- 6. SECTION SARAN --- */
+.saran-card {
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+  border: 1px solid rgba(13, 110, 253, 0.1);
+  padding: 30px;
+}
+
+body.dark-mode .saran-card {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%) !important;
+}
+
+.email-dest-input {
+  background-color: rgba(13, 110, 253, 0.05) !important;
+  border: 1px dashed rgba(13, 110, 253, 0.2) !important;
+  color: rgba(13, 110, 253, 0.5) !important;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+/* --- 7. SOCIAL ICONS ANIMATION --- */
+.social-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  transform: rotate(360deg) scale(1.2);
+  filter: brightness(1.2);
+}
+
+.wa {
+  background: #25d366;
+}
+.inst {
+  background: #e4405f;
+}
+.fb {
+  background: #1877f2;
+}
+
+/* --- 8. UTILITIES --- */
+.section-padding {
+  padding: 100px 0;
+}
+
+.section-alt {
+  background-color: var(--bg-alt-light) !important;
+}
+
+.profile-img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 20px;
+  border: 5px solid var(--primary-blue);
+  transition: 0.5s;
+}
+
+.profile-img:hover {
+  transform: scale(1.05) rotate(2deg);
+}
+
+#kontak iframe {
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+}
