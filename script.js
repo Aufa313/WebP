@@ -8,11 +8,11 @@ AOS.init({
 // 2. Gabungan Efek Mengetik
 const typingElement = document.getElementById("typing-effect");
 const words = [
-  "Fintech Expert",
+  "Fintech Enthusiast",
   "Cybersecurity",
   "AI Developer",
   "Informatics Student",
-  "Designer",
+  "Tech Enthusiast",
 ];
 let wordIdx = 0,
   charIdx = 0,
@@ -77,7 +77,7 @@ window.addEventListener("scroll", () => {
 
 document.addEventListener("DOMContentLoaded", typeEffect);
 
-// Logic Form Saran
+// Form Saran
 const saranForm = document.getElementById("saran-form");
 
 if (saranForm) {
